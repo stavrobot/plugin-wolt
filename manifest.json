@@ -9,11 +9,13 @@
     },
     "latitude": {
       "description": "Default search latitude.",
-      "required": true
+      "required": true,
+      "secret": false
     },
     "longitude": {
       "description": "Default search longitude.",
-      "required": true
+      "required": true,
+      "secret": false
     }
   }
 }
