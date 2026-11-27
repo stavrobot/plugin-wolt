@@ -10,12 +10,12 @@
     "latitude": {
       "description": "Default search latitude.",
       "required": true,
-      "secret": false
+      "type": "number"
     },
     "longitude": {
       "description": "Default search longitude.",
       "required": true,
-      "secret": false
+      "type": "number"
     }
   }
 }
